@@ -10,6 +10,15 @@
   <update_contact>hub_AT_figuiere.net</update_contact>
   <developer_name>Dexed Developers</developer_name>
   <releases>
+    <release date="2026-11-27" version="1.1.1">
+      <description>
+        <ul>
+          <li>Better preset import from previous (1.0.x) version</li>
+          <li>Fix cartridge saving from DAW settings</li>
+          <li>Fix missing update on Pitch EG Level and oscKeySync</li>
+        </ul>
+      </description>
+    </release>
     <release date="2026-10-31" version="1.1.0">
       <description>
         <ul>
